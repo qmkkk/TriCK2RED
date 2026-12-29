@@ -1,0 +1,48 @@
+{
+  "seed": 20261229,
+  "montgomery": [
+    {
+      "q": 8380417,
+      "r": 24,
+      "q_inv": 8380415,
+      "samples_including_edges": 100005,
+      "max_abs_t_observed": 8330967,
+      "first_t_below_minus_q": null,
+      "first_single_correction_mismatch": null
+    },
+    {
+      "q": 3329,
+      "r": 13,
+      "q_inv": 3327,
+      "samples_including_edges": 100005,
+      "max_abs_t_observed": 3006,
+      "first_t_below_minus_q": null,
+      "first_single_correction_mismatch": null
+    },
+    {
+      "q": 12289,
+      "r": 15,
+      "q_inv": 12287,
+      "samples_including_edges": 100005,
+      "max_abs_t_observed": 10729,
+      "first_t_below_minus_q": null,
+      "first_single_correction_mismatch": null
+    }
+  ],
+  "plantard": [
+    {
+      "q": 8380417,
+      "l": 24,
+      "q_inv": 210693856944127,
+      "samples_including_edges": 1000006,
+      "first_mismatch": null
+    },
+    {
+      "q": 3329,
+      "l": 14,
+      "q_inv": 72813823,
+      "samples_including_edges": 1000006,
+      "first_mismatch": null
+    }
+  ]
+}

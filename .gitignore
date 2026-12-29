@@ -1,0 +1,12 @@
+.Xil/
+xsim.dir/
+*.vvp
+*.wdb
+*.pb
+*.jou
+*.log
+*.dcp
+__pycache__/
+*.pyc
+sota/run/
+sota/verify/*_vectors.txt

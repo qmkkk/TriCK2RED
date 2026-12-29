@@ -1,0 +1,6 @@
+design_id,target_ns,cycles,modes,LUT,FF,CARRY4,DSP,WNS,WHS,TNS,fail,met,rtl_checked,net_checked,src,dst,levels
+mont_dsp,4.0,7,"D, dual-K, F",351,370,74,5,0.201,0.092,0.0,0,True,102430,102430,core/mf3_reg/CLK,core/fmq4_reg[29]/D,6  (CARRY4=5 LUT4=1)
+mont_logic,4.0,7,"D, dual-K, F",417,551,95,0,0.11,0.054,0.0,0,True,102430,102430,core/md3_reg[9]/C,core/dmq4_reg[46]/D,8  (CARRY4=7 LUT5=1)
+kali_shared,4.0,7,"D, dual-K",432,472,102,0,-1.688,0.064,-20.015,29,False,102430,102430,core/d_t4_6_reg[11]/C,data_out_reg[21]/D,13  (CARRY4=10 LUT2=1 LUT5=1 LUT6=1)
+plantard4,4.0,10,"D, dual-K",325,451,98,4,-0.209,0.043,-0.587,7,False,65536,65536,core/u_core/d_acc_a4_reg[17]/C,core/u_core/d_t5_reg[24]/D,10  (CARRY4=9 LUT2=1)
+plantard6,6.0,10,"D, dual-K",325,451,98,4,1.403,0.129,0.0,0,True,65536,65536,core/u_core/d_acc_b4_reg[21]/C,core/u_core/d_t5_reg[24]/D,11  (CARRY4=9 LUT1=1 LUT2=1)
